@@ -1,11 +1,13 @@
 (function () {
+        var ONE_CLICK_ORIGIN = "https://payfast.stg.greenn.com.br";
         function forwardUpsellSession() {
           var query = new URLSearchParams(window.location.search);
 
           document.querySelectorAll('a[href*="/one-click/"]').forEach(function (link) {
             var url = new URL(link.href);
+            if (url.origin !== ONE_CLICK_ORIGIN || url.pathname.indexOf("/one-click/") !== 0) return;
 
-            ["token", "s_id", "ch_id"].forEach(function (param) {
+            ["token", "s_id", "ch_id", "f_entry", "f_untracked"].forEach(function (param) {
               var value = query.get(param);
               if (value) url.searchParams.set(param, value);
             });
