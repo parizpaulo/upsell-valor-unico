@@ -7,16 +7,37 @@
 <title>Valor Único</title>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="vu">
+<nav class="wrap"><span>Valor Único</span><span class="badge">Apps &amp; Software</span></nav>
 <main>
-<span class="badge">Compra aprovada!</span>
-<svg class="seal" viewBox="0 0 96 96" aria-hidden="true"><path d="M30 54 18 86l14-4 9 11 9-30zM66 54l12 32-14-4-9 11-9-30z" fill="#0877b8"/><circle cx="48" cy="38" r="32" fill="#2eae4f"/><circle cx="48" cy="38" r="23" fill="#009688"/><path d="m36 38 9 9 16-18" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<section class="wrap hero">
+<span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>Compra aprovada!</span>
 <h1>Valor Único</h1>
-<p>Leve também o Valor Único, produto criado para testes do time de Garantia de Qualidade, com garantia de 7 dias.</p>
+<p class="lead">Antes de sair, leve também o Valor Único, criado para testes rigorosos e abrangentes do time de Garantia de Qualidade.</p>
+<div class="actions">
 <a class="buy" href="http://localhost:3000/one-click/0" data-upsell-loading>Sim, quero adicionar ao meu pedido!</a>
 <a class="decline" href="http://localhost:3000/one-click/0?action=decline">Hoje não!</a>
-<p><small>Página de teste (QA).</small></p>
+</div>
+</section>
+<section class="band"><div class="wrap">
+<h2>O que vem no seu pedido</h2>
+<div class="grid">
+<article><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.500 13 17 22l-5-3-5 3 1.500-9"/></svg></span><h3>Cenários realistas</h3><p>Criado para simular situações reais de compra durante os testes.</p></article>
+<article><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 9 5 12 1.800-5.200L21 14zM7.200 2.200 8 5.100M5.100 8 2.200 7.200M14 4.100 12 6M6 12l-1.900 2"/></svg></span><h3>Um clique</h3><p>Adicione ao pedido sem preencher os dados de novo.</p></article>
+<article><span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22c5-1.500 8-4 8-9V5l-8-3-8 3v8c0 5 3 7.500 8 9z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Garantia de 7 dias</h3><p>Você tem 7 dias de garantia sobre o produto.</p></article>
+</div>
+</div></section>
+<section class="wrap final">
+<h2>Falta só um clique.</h2>
+<p class="lead">Inclua o Valor Único na compra que você acabou de fazer.</p>
+<div class="actions">
+<a class="buy" href="http://localhost:3000/one-click/0" data-upsell-loading>Sim, quero adicionar ao meu pedido!</a>
+<a class="decline" href="http://localhost:3000/one-click/0?action=decline">Hoje não!</a>
+</div>
+</section>
 </main>
+<footer>Página de teste (QA).</footer>
 <script src="upsell.js"></script>
+<script src="confetti.js"></script>
 </body>
 </html>
