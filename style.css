@@ -318,3 +318,81 @@ footer {
     stroke-dashoffset: 80;
   }
 }
+
+.offer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: min(100%, 440px);
+  padding: 32px 24px;
+  border-radius: 28px;
+  background: var(--acao);
+  color: var(--acao-texto);
+  animation: pulse 2.4s ease-in-out infinite;
+}
+.offer strong {
+  font-size: clamp(64px, 14vw, 104px);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+.offer small {
+  font-size: 0.35em;
+  letter-spacing: 0;
+}
+.offer-tag {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #a3e635;
+  color: #10231a;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+@keyframes pulse {
+  50% {
+    transform: scale(1.03);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .offer {
+    animation: none;
+  }
+}
+
+.oferta .hero {
+  max-width: none;
+  gap: 24px;
+  padding-block: 40px;
+  background: radial-gradient(circle at 50% 55%, #1f7a43, #06170e 70%);
+  color: #fff;
+}
+.oferta h1 {
+  font-size: clamp(32px, 5vw, 52px);
+}
+.oferta .hero .offer {
+  width: min(100%, 680px);
+  background: #a3e635;
+  color: #06170e;
+  box-shadow: 0 0 0 12px rgba(163, 230, 53, 0.2), 0 30px 80px -10px rgba(163, 230, 53, 0.45);
+}
+.oferta .hero .offer strong {
+  font-size: clamp(84px, 20vw, 180px);
+}
+.oferta .hero .offer-tag {
+  background: #06170e;
+  color: #a3e635;
+  font-size: 16px;
+}
+.oferta .hero .buy {
+  width: min(100vw - 48px, 680px);
+  min-height: 76px;
+  font-size: 22px;
+  background: #fff;
+  color: #06170e;
+}
+.oferta .hero .decline {
+  color: #d5e8dc;
+}
