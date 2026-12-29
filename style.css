@@ -1,58 +1,320 @@
 /* Estilo de Matheus Mongarde (ZapFlow OS, MIT). https://github.com/matheusmongarde/zapflow */
-@font-face{font-family:Jakarta;src:url(font.woff2) format('woff2');font-weight:200 800;font-display:swap}
-:root{--fundo:#f4f9f5;--faixa:#fff;--rebaixo:#e6f2ea;--tinta:#10231a;--tinta-2:#4d6357;--linha:#d6e5db;--acao:#14532d;--acao-hover:#166534;--acao-texto:#fff;--acento:#15803d;--claro:#dcf2e3}
-.co{--fundo:#06170e;--faixa:#0b2215;--rebaixo:#123523;--tinta:#eefaf1;--tinta-2:#a9c9b5;--linha:#1f4a32;--acao:#a3e635;--acao-hover:#bef264;--acao-texto:#10231a;--acento:#a3e635;--claro:#17452b}
-*{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--fundo);color:var(--tinta);font-family:Jakarta,system-ui,sans-serif;line-height:1.6}
-svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:22px;height:22px;flex:none}
-.wrap{width:100%;max-width:1120px;margin:0 auto;padding-inline:24px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:24px;font-weight:700}
-.badge{display:inline-flex;align-items:center;gap:8px;background:var(--claro);color:var(--acento);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600}
-h1{font-size:clamp(44px,9vw,104px);font-weight:400;letter-spacing:-.045em;line-height:1}
-h2{font-size:clamp(28px,4vw,44px);font-weight:400;letter-spacing:-.03em;line-height:1.15}
-h3{font-size:18px;font-weight:600}
-p{color:var(--tinta-2)}
-.lead{font-size:clamp(17px,2vw,21px);max-width:580px}
-.buy{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:12px 36px;border-radius:999px;background:var(--acao);color:var(--acao-texto);font-weight:700;text-align:center;text-decoration:none;transition:background .2s}
-.buy:hover{background:var(--acao-hover)}
-.decline{font-size:14px;color:var(--tinta-2)}
-.actions{display:flex;flex-direction:column;align-items:center;gap:14px}
-.icon{display:grid;place-items:center;width:56px;height:56px;border-radius:18px;background:var(--claro);color:var(--acento)}
-section{padding-block:80px}
-.band{background:var(--faixa);border-block:1px solid var(--linha)}
-.hero{min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:28px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:48px}
-.grid article{display:flex;flex-direction:column;gap:14px}
-.final{display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px}
-footer{padding-block:32px;text-align:center;font-size:13px;color:var(--tinta-2)}
-.co .hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;justify-items:start;text-align:left;gap:48px}
-.co h1{font-weight:800;font-size:clamp(44px,7vw,84px)}
-.co .copy{display:flex;flex-direction:column;align-items:flex-start;gap:28px}
-.co .actions{align-items:flex-start}
-.co .final .actions{align-items:center}
-.co .art{justify-self:center;width:100%;aspect-ratio:1;max-width:420px;border-radius:50%;background:var(--rebaixo);display:grid;place-items:center;color:var(--acento)}
-.co .art svg{width:52%;height:52%;stroke-width:1}
-.co .buy{border-radius:14px}
-.steps{list-style:none;margin-top:40px}
-.steps li{display:grid;grid-template-columns:100px 1fr 1.4fr;gap:24px;align-items:baseline;padding-block:32px;border-top:1px solid var(--linha)}
-.steps b{font-size:44px;font-weight:200;color:var(--acento)}
-@media (max-width:760px){
-section{padding-block:56px}
-.grid,.co .hero{grid-template-columns:1fr}
-.co .art{max-width:260px;order:-1}
-.steps li{grid-template-columns:1fr;gap:8px}
+@font-face {
+  font-family: Jakarta;
+  src: url(font.woff2) format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
 }
-.confetti{position:fixed;top:-16px;width:9px;height:15px;border-radius:2px;pointer-events:none;z-index:9}
-.word{display:inline-block;white-space:nowrap}
-.letter{display:inline-block;animation:letter .7s cubic-bezier(.2,1.4,.4,1) both}
-.animated .hero .badge{animation:rise .6s both}
-.animated .hero .lead{animation:rise .7s .9s both}
-.animated .hero .actions{animation:rise .7s 1.15s both}
-.animated .art{animation:pop .9s .3s cubic-bezier(.2,1.4,.4,1) both}
-.animated .art svg *{stroke-dasharray:80;animation:draw 1.4s .7s both}
-.reveal{opacity:0;transform:translateY(32px);transition:opacity .7s,transform .7s}
-.reveal.visible{opacity:1;transform:none}
-@keyframes letter{from{opacity:0;transform:translateY(.7em) rotate(12deg)}}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
-@keyframes pop{from{opacity:0;transform:scale(.6)}}
-@keyframes draw{from{stroke-dashoffset:80}}
+:root {
+  --fundo: #f4f9f5;
+  --faixa: #fff;
+  --rebaixo: #e6f2ea;
+  --tinta: #10231a;
+  --tinta-2: #4d6357;
+  --linha: #d6e5db;
+  --acao: #14532d;
+  --acao-hover: #166534;
+  --acao-texto: #fff;
+  --acento: #15803d;
+  --claro: #dcf2e3;
+}
+.co {
+  --fundo: #06170e;
+  --faixa: #0b2215;
+  --rebaixo: #123523;
+  --tinta: #eefaf1;
+  --tinta-2: #a9c9b5;
+  --linha: #1f4a32;
+  --acao: #a3e635;
+  --acao-hover: #bef264;
+  --acao-texto: #10231a;
+  --acento: #a3e635;
+  --claro: #17452b;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: var(--fundo);
+  color: var(--tinta);
+  font-family: Jakarta, system-ui, sans-serif;
+  line-height: 1.6;
+}
+svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  width: 22px;
+  height: 22px;
+  flex: none;
+}
+.wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-inline: 24px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 24px;
+  font-weight: 700;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--claro);
+  color: var(--acento);
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 600;
+}
+h1 {
+  font-size: clamp(44px, 9vw, 104px);
+  font-weight: 400;
+  letter-spacing: -0.045em;
+  line-height: 1;
+}
+h2 {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+p {
+  color: var(--tinta-2);
+}
+.lead {
+  font-size: clamp(17px, 2vw, 21px);
+  max-width: 580px;
+}
+.buy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 60px;
+  padding: 12px 36px;
+  border-radius: 999px;
+  background: var(--acao);
+  color: var(--acao-texto);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.buy:hover {
+  background: var(--acao-hover);
+}
+.decline {
+  font-size: 14px;
+  color: var(--tinta-2);
+  align-items: center;
+}
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  background: var(--claro);
+  color: var(--acento);
+}
+section {
+  padding-block: 80px;
+}
+.band {
+  background: var(--faixa);
+  border-block: 1px solid var(--linha);
+}
+.hero {
+  min-height: min(78vh, 720px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 28px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  margin-top: 48px;
+}
+.grid article {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.final {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+footer {
+  padding-block: 32px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--tinta-2);
+}
+.co .hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  justify-items: start;
+  text-align: left;
+  gap: 48px;
+}
+.co h1 {
+  font-weight: 800;
+  font-size: clamp(44px, 7vw, 84px);
+}
+.co .copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+.co .actions {
+  align-items: center;
+}
+.co .art {
+  justify-self: center;
+  width: 100%;
+  aspect-ratio: 1;
+  max-width: 420px;
+  border-radius: 50%;
+  background: var(--rebaixo);
+  display: grid;
+  place-items: center;
+  color: var(--acento);
+}
+.co .art svg {
+  width: 52%;
+  height: 52%;
+  stroke-width: 1;
+}
+.co .buy {
+  border-radius: 14px;
+}
+.steps {
+  list-style: none;
+  margin-top: 40px;
+}
+.steps li {
+  display: grid;
+  grid-template-columns: 100px 1fr 1.4fr;
+  gap: 24px;
+  align-items: baseline;
+  padding-block: 32px;
+  border-top: 1px solid var(--linha);
+}
+.steps b {
+  font-size: 44px;
+  font-weight: 200;
+  color: var(--acento);
+}
+@media (max-width: 760px) {
+  section {
+    padding-block: 56px;
+  }
+  .grid,
+  .co .hero {
+    grid-template-columns: 1fr;
+  }
+  .co .art {
+    max-width: 260px;
+    order: -1;
+  }
+  .steps li {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+.confetti {
+  position: fixed;
+  top: -16px;
+  width: 9px;
+  height: 15px;
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 9;
+}
+.word {
+  display: inline-block;
+  white-space: nowrap;
+}
+.letter {
+  display: inline-block;
+  animation: letter 0.7s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+.animated .hero .badge {
+  animation: rise 0.6s both;
+}
+.animated .hero .lead {
+  animation: rise 0.7s 0.9s both;
+}
+.animated .hero .actions {
+  animation: rise 0.7s 1.15s both;
+}
+.animated .art {
+  animation: pop 0.9s 0.3s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+.animated .art svg * {
+  stroke-dasharray: 80;
+  animation: draw 1.4s 0.7s both;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition:
+    opacity 0.7s,
+    transform 0.7s;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+@keyframes letter {
+  from {
+    opacity: 0;
+    transform: translateY(0.7em) rotate(12deg);
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 80;
+  }
+}
