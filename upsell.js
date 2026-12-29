@@ -1,5 +1,5 @@
 (function () {
-        var ONE_CLICK_ORIGIN = "https://payfast.stg.greenn.com.br";
+        var ONE_CLICK_ORIGIN = "https://payfast.greenn.com.br";
         function forwardUpsellSession() {
           var query = new URLSearchParams(window.location.search);
 
